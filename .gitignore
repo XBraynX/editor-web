@@ -1,0 +1,26 @@
+# Entornos virtuales y caches de Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Configuracion local y logs
+app_settings.json
+*.log
+codeninty.py
+
+# Videos, audios y salidas pesadas (evita superar el limite de 100 MB de GitHub)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.m4v
+*.mp3
+*.wav
+*.m4a
+*.srt
+*.ae.json
+*.jsx
+!requirements.txt
